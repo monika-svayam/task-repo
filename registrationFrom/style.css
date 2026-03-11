@@ -1,0 +1,47 @@
+body {
+    font-family: Arial;
+    background: white;
+    padding: 10px;
+    text-align: center;
+
+}
+
+h1 {
+    text-align: center;
+
+}
+
+#form {
+    padding: 20px;
+    /* width: 500px; */
+}
+
+input,
+select {
+    padding: 5px;
+    margin-top: 10px;
+
+}
+
+
+
+button {
+    margin-top: 15px;
+    padding: 10px;
+    background: blue;
+    color: white;
+    border: none;
+
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    white-space: nowrap;
+}
+
+
+button:hover {
+    background: rgb(67, 197, 106);
+
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration From</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Registration From</h1>
+
+        <form id="form">
+
+
+
+            <label>Name:</label>
+            <input type="text" name="name" placeholder="Enter Name" id="Name">
+            <span class="error" id="nameError"></span>
+            <br><br>
+
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="Enter Email" id="email">
+            <span class="error" id="emailError"></span>
+            <br><br>
+
+
+            <label>Ph.Number:</label>
+            <input type="tel" name="PhoneNumber" placeholder="Enter Phone Number" id="phone">
+            <span class="error" id="phoneError"></span>
+            <br><br>
+
+            <label>Password:</label>
+            <input type="password" name="password" placeholder="Enter Password" id="password">
+            <span class="error" id="passError"></span>
+            <br><br>
+
+            <label>Confirm Pass:</label>
+            <input type="password" name="password" placeholder="Confirm Password" id="confirm">
+            <span class="error" id="confirmError"></span>
+            <br><br>
+
+    </div>
+
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="Male" id="male">
+    <label for="male">Male</label>
+
+    <input type="radio" name="gender" value="female" id="female">
+    <label for="female">Female</label>
+
+
+    <br><br>
+
+    <label>Skills:</label>
+    <input type="checkbox" name="skills" value="HTML" id="html">
+    <label for="html">HTML</label>
+
+    <input type="checkbox" name="skills" value="CSS" id="css">
+    <label for="css">CSS</label>
+
+    <input type="checkbox" name="skills" value="javaScript" id="jscript">
+    <label for="jscript">javaScript</label>
+
+
+    <br><br>
+
+
+    <label>City:</label>
+    <select id="city">
+        <option value="">Select City</option>
+        <option>Lucknow</option>
+        <option>Delhi</option>
+        <option>Mumbai</option>
+        <option>Ayodhya</option>
+    </select>
+
+    <span class="error" id="cityError"></span>
+    <br><br>
+
+    <button type="submit">Register</button>
+
+    </form>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
