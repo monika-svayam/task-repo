@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Management System</h1>
+
+
+        <form id="studentForm">
+            <label>Name:</label>
+            <input type="text" name="Name" placeholder="Student Name" id="name">
+            <br><br>
+
+            <label>Roll No:</label>
+            <input type="text" name="Roll No" placeholder="Roll Number" id="roll">
+            <br><br>
+
+            <label>Course:</label>
+            <input type="text" name="Course" placeholder="Course" id="course">
+            <br><br>
+
+
+            <label>Marks:</label>
+            <input type="number" name="Marks" placeholder="Marks" id="marks">
+            <br><br>
+
+
+            <button type="submit">Add Student</button>
+            <br><br>
+        </form>
+        
+        <div class="top-bar">
+            
+            
+            <input type="text" placeholder="Search By name" id="search">
+            <h2>Total Students: <span id="total">0</span></h2>
+        </div>
+
+
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Roll</th>
+                    <th>Course</th>
+                    <th>Marks</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="studentTable"></tbody>
+
+        </table>
+
+ </div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>

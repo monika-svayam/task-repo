@@ -2,8 +2,7 @@ document.getElementById("form").addEventListener("submit", function (e) {
 
     e.preventDefault();
 
-    //  alert("Form Submit Triggered");
-
+    
     let name = document.getElementById("Name").value
     let email = document.getElementById("email").value
     let phone = document.getElementById("phone").value
@@ -27,7 +26,7 @@ document.getElementById("form").addEventListener("submit", function (e) {
     let emailPatt = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
     if (!emailPatt.test(email)) {
-        document.getElementById("emailError").innerText = "Invalid Email formate"
+        document.getElementById("emailError").innerText = "Email required"
         valid = false;
     }
     else {
